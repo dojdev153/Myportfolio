@@ -4,11 +4,17 @@
   "description": "Backend API for dojdev's cyberpunk portfolio",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "test": "jest"
   },
-  "keywords": ["portfolio", "backend", "api", "express", "mongodb"],
+  "keywords": [
+    "portfolio",
+    "backend",
+    "api",
+    "express",
+    "mongodb"
+  ],
   "author": "HITAYEZU Frank Duff (dojdev)",
   "license": "MIT",
   "dependencies": {
